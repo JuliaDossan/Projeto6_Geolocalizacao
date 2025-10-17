@@ -1,0 +1,136 @@
+:root {
+  --bg: #f6fbff;
+  --card: #ffffff;
+  --accent: #0b78d1;
+  --muted: #58676f;
+  --radius: 14px;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding-top: 100px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+body {
+  background: linear-gradient(180deg, var(--bg), #e9f3ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 12px 40px rgba(12, 40, 80, 0.12);
+  padding: 28px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin: 0;
+  line-height: 1.05;
+  color: #03263f;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+p.lead {
+  margin: 10px 0 18px 0;
+  color: var(--muted);
+}
+
+.map-wrap {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.map-card {
+  flex: 1 1 640px;
+  min-width: 300px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(248, 252, 255, 0.9));
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 6px 18px rgba(12, 40, 80, 0.06);
+  text-align: center;
+}
+
+.map-card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  outline: 4px solid rgba(11, 120, 209, 0.06);
+  cursor: pointer;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 220px;
+}
+
+#getLocation {
+  background: var(--accent);
+  color: white;
+  border: 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(11, 120, 209, 0.18);
+}
+
+#getLocation:active {
+  transform: translateY(1px)
+}
+
+.hint {
+  background: #f1f7ff;
+  border-radius: 10px;
+  padding: 10px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.legend {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.legend span {
+  background: #fff;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  box-shadow: 0 6px 12px rgba(12, 40, 80, 0.04);
+}
+
+@media (max-width:800px) {
+  .map-wrap {
+    flex-direction: column
+  }
+
+  .controls {
+    flex-direction: row;
+    justify-content: space-between
+  }
+}

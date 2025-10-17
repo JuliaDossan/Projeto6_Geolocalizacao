@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+  <title>Descubra Seu Mundo &#x1F30D;</title>
+  <link rel="icon" href="https://edube.org/uploads/media/default/0001/04/web-favicon.png" />
+
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Descubra Seu Mundo &#x1F30D;</h1>
+        <p class="lead">Clique em um continente no mapa para aprender sobre rios, montanhas e pontos de referência. Use
+          o botão para descobrir em qual continente você está agora.</p>
+      </div>
+    </header>
+
+    <section class="map-wrap" >
+      <div class="map-card" >
+        <h2 style="margin:0 0 8px 0;font-size:1.05rem">Mapa-mundi interativo</h2>
+        <p class="hint">Clique em qualquer continente (áreas clicáveis definidas) — o JavaScript
+          mostrará informações detalhadas.</p>
+
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg"
+          alt="Mapa-múndi interativo — clique em um continente"  usemap="#worldmap"/>
+
+
+        <map name="worldmap" id="worldmap">
+          <!-- América do Norte -->
+          <area shape="rect" coords="386,283,41,17" href="#" title="América do Norte" id="América do Norte"
+            alt="América do Norte" data-continent="America do Norte" />
+
+          <!-- América do Sul -->
+          <area shape="rect" coords="209,501,358,288" href="#" title="América do Sul" id="América do Sul"
+            alt="América do Sul" data-continent="America do Sul" />
+
+          <!-- Europa -->
+          <area shape="rect" coords="391,68,505,217" href="#" title="Europa" id="Europa" alt="Europa"
+            data-continent="Europa" />
+
+          <!-- África -->
+          <area shape="rect" coords="533,217,387,448" href="#" title="África" id="África" alt="África"
+            data-continent="Africa" />
+
+          <!-- Ásia -->
+          <area shape="rect" coords="893,153,506,1" href="#" title="Ásia" id="Ásia" alt="Ásia" data-continent="Ásia" />
+
+          <!-- Austrália e Oceania -->
+          <area shape="rect" coords="679,353,872,480" href="#" title="Austrália e Oceania" id="Austrália e Oceania"
+            alt="Austrália e Oceania" data-continent="Oceania" />
+        </map>
+
+        <div class="legend">
+          <span>🌍 Clique em um continente</span>
+          <span>📍 Usar geolocalização</span>
+        </div>
+      </div>
+
+
+      <aside class="controls">
+        <div>
+          <button id="getLocation" type="button">Descobrir localização</button>
+        </div>
+
+        <div id="infoPanel" class="hint" style="min-width:220px">
+          Painel de informações: aqui o JavaScript exibirá o continente detectado e fatos geográficos.
+        </div>
+      </aside>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
